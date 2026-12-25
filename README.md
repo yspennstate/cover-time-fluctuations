@@ -1,5 +1,7 @@
 # Cover-time fluctuations beyond the maximal hitting-time scale
 
+Zenodo: [doi:10.5281/zenodo.23329643](https://doi.org/10.5281/zenodo.23329643) (all versions).
+
 Yitzchak Shmalo
 Einstein Institute of Mathematics, The Hebrew University of Jerusalem
 
