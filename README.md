@@ -1,7 +1,5 @@
 # Cover-time fluctuations beyond the maximal hitting-time scale
 
-Zenodo: [10.13140/rg.2.2.23021.55521](https://doi.org/10.13140/rg.2.2.23021.55521)
-
 Zenodo: [doi:10.5281/zenodo.23329643](https://doi.org/10.5281/zenodo.23329643) (all versions).
 
 Yitzchak Shmalo
